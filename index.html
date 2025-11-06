@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Oh Boy or Oh Girl?</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&amp;family=Lato:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#30d9e8",
+            "background-light": "#f6f8f8",
+            "background-dark": "#112021",
+            "pastel-blue": "#A7C7E7",
+            "pastel-pink": "#F8C8DC",
+            "gold": "#FFD700",
+            "off-white": "#FDFCFB",
+            "charcoal": "#4A4A4A",
+            "dark-text": "#112021",
+            "light-text": "#f6f8f8",
+          },
+          fontFamily: {
+            "display": ["Playfair Display", "serif"],
+            "body": ["Lato", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          backgroundImage: {
+            'baby-pattern': "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23E8EBF3' fill-opacity='0.4'%3E%3Cpath d='M36 34.094c1.333 0 2.533.533 3.4 1.6l.8 1.2a1.2 1.2 0 0 1-2.08.8l-.8-1.2a1.2 1.2 0 0 0-1.32-.4c-1.333.267-2.4 1.333-2.4 2.6v.306c0 1.2.933 2.2 2.2 2.4l.6.2a1.2 1.2 0 0 1 .4 2.32c-1.333 0-2.533-.533-3.4-1.6l-.8-1.2a1.2 1.2 0 0 1 2.08-.8l.8 1.2a1.2 1.2 0 0 0 1.32.4c1.333-.267 2.4-1.333 2.4-2.6v-.306c0-1.2-.933-2.2-2.2-2.4l-.6-.2a1.2 1.2 0 0 1-.4-2.32zM52.8 13.2a1.2 1.2 0 1 1-1.6 2.08l-.8-1.2a1.2 1.2 0 0 0-1.32-.4c-1.333.267-2.4 1.333-2.4 2.6v.306c0 1.2.933 2.2 2.2 2.4l.6.2a1.2 1.2 0 0 1 .4 2.32c-1.333 0-2.533-.533-3.4-1.6l-.8-1.2a1.2 1.2 0 0 1 2.08-.8l.8 1.2a1.2 1.2 0 0 0 1.32.4c1.333-.267 2.4-1.333 2.4-2.6v-.306c0-1.2-.933-2.2-2.2-2.4l-.6-.2a1.2 1.2 0 0 1-.4-2.32zM12 55.35l-1.8-1.8 3.6-3.6-1.8-1.8-3.6 3.6-1.8-1.8 3.6-3.6-1.8-1.8-3.6 3.6-1.8-1.8 5.4-5.4 5.4 5.4-1.8 1.8-3.6-3.6-1.8 1.8 3.6 3.6-1.8 1.8-3.6-3.6zM10 5l-1.5 4.5h-4.5l3.5 3-1.5 4.5 3.5-3 3.5 3-1.5-4.5 3.5-3h-4.5zM50 50l-1.5 4.5h-4.5l3.5 3-1.5 4.5 3.5-3 3.5 3-1.5-4.5 3.5-3h-4.5z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")",
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      font-size: 24px;
+    }
+    .material-symbols-outlined.baby-icon {
+      font-size: 32px;
+    }
+  </style>
+</head>
+<body class="font-body bg-off-white dark:bg-background-dark">
+<button id="dark-mode-toggle" style="position: fixed; top: 10px; right: 10px; z-index: 999; background: #fff; border: 1px solid #ccc; padding: 8px 12px; cursor: pointer;">Toggle Dark Mode</button>
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden bg-baby-pattern bg-repeat">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5 sm:py-8 md:py-12 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-4xl flex-1 px-4 sm:px-6 md:px-0">
+<div class="@container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4" data-alt="Soft pink and blue abstract clouds background" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.4) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3Eo06aB1kFvK6ze2jnugGc_qrDbzYtBVAFBKN0u9rDZl6HN97i5K97IQW825zmUKwwrXU0pZxzBaOSJMjsr0_Zd1pGNHPDes2caUWQsRjg3-9ZIRf-QUQZba_til2h3qJ28eDa3_f3s8anWqluXWobsLHKqPH4EkNAFpnOnxcgaJTm5ACbrUgFfK5Xp0R1XtKgYBrkTY9-p1L4pv1Ma6B5l8hQGsg59QVxzfEcb99ihL8GgcNaAyw6uXjhTa1aayIXIgMjl6xYC6R");'>
+<div class="flex flex-col gap-2 text-center">
+<h1 class="text-white text-5xl font-black leading-tight tracking-tight font-display @[480px]:text-7xl">
+                    Oh Boy or Oh Girl?
+                  </h1>
+<h2 class="text-white text-base font-normal leading-normal @[480px]:text-lg">
+                    Join us to celebrate the upcoming arrival of Baby Smith!
+                  </h2>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex flex-col items-center">
+<div class="w-full bg-white dark:bg-background-dark/50 rounded-xl shadow-md border border-gray-100 dark:border-gray-800 p-6 sm:p-8">
+<div class="flex flex-col md:flex-row gap-6 md:gap-8 items-center">
+<div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-white dark:border-background-dark shadow-lg flex-shrink-0">
+<img alt="Jessica and Mark smiling, excited for their baby's arrival" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6bd1DS_zOvfqX4JwQTwbqvYNbPabq5zW0DodbI6r1RyCwI2IHXQGwShS1G09Ss_WFNTh90FRxU0QTDJAHpMkY51HuYNT-S56ZMN1rdCT0s9FZ_byqJiAx24sTegHyghRDkMirGcZ6MwLEeVWBZMUR2AtWbHxZekI9_yMKvxRB88M5HpIQy32OS5Qr3VAaL7_fQJp6Lz0vAIQbZeM7Fv2lsRUVZSLvZXgYjuCkeuHY8-WW-VbKsw0FKuAr3qyZR_TasmDsd4PGFfim"/>
+</div>
+<div class="flex flex-col text-center md:text-left">
+<h2 class="text-charcoal dark:text-light-text text-[28px] font-bold leading-tight tracking-tight font-display">You're Invited to Our Gender Reveal &amp; Baby Shower</h2>
+<p class="text-charcoal dark:text-light-text/80 text-base font-normal leading-relaxed pt-3">
+                  Pink or blue, we simply can't say! Help us welcome our little one on the way. Join us for a day of fun, games, and celebration for the parents-to-be, Jessica &amp; Mark.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 p-4 mt-8">
+<div class="flex flex-col flex-1 gap-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark/50 p-6 items-center text-center shadow-sm">
+<span class="material-symbols-outlined text-pastel-blue">calendar_month</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-charcoal dark:text-light-text text-base font-bold leading-tight">Saturday, August 24th</h3>
+<p class="text-gray-500 dark:text-light-text/60 text-sm font-normal leading-normal">Date</p>
+</div>
+</div>
+<div class="flex flex-col flex-1 gap-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark/50 p-6 items-center text-center shadow-sm">
+<span class="material-symbols-outlined text-pastel-pink">schedule</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-charcoal dark:text-light-text text-base font-bold leading-tight">2:00 PM - 5:00 PM</h3>
+<p class="text-gray-500 dark:text-light-text/60 text-sm font-normal leading-normal">Time</p>
+</div>
+</div>
+<div class="flex flex-col flex-1 gap-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark/50 p-6 items-center text-center shadow-sm">
+<span class="material-symbols-outlined text-gold">location_on</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-charcoal dark:text-light-text text-base font-bold leading-tight">The Grand Ballroom</h3>
+<p class="text-gray-500 dark:text-light-text/60 text-sm font-normal leading-normal">123 Celebration Lane, Happytown</p>
+</div>
+</div>
+</div>
+<div class="flex px-4 py-3 mt-4">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl object-cover" data-alt="A map showing the location of The Grand Ballroom at 123 Celebration Lane" data-location="Happytown" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCooyfXoXXl15kOVNGvOEuzZPG5xfgBkDOCdQTwzHehsoytInW62lvGbzb31-A7Fu9NUZ3yVd6vEE7l9MXg6deFFq9PzbaYHaAbYslUlxRG-n58oLO22_xKJuATI4_BkxazcepHmDMzGLLm8j0d8PrV8b5poJa_slhgCxLkIwj3na8ofuJnVUdjlGazBJ3hitEabfJKz04LarJ9iVC9F-ZJUSqdMGCKmc_E9EFiuv86pPFgdYt3etaE7Ae4AbjjIicv6Xpjq0p7GdpM");'></div>
+</div>
+<div class="mt-12 bg-white dark:bg-background-dark/50 rounded-xl p-6 sm:p-8 shadow-md border border-gray-100 dark:border-gray-800">
+<div class="text-center mb-8">
+<span class="material-symbols-outlined baby-icon text-gold">crib</span>
+<h2 class="text-charcoal dark:text-light-text text-2xl font-bold leading-tight tracking-tight font-display mt-2">Fun &amp; Games</h2>
+<p class="text-charcoal dark:text-light-text/80 text-base font-normal leading-relaxed mt-2 max-w-md mx-auto">Get ready for some baby shower fun! We'll have games, prizes, and lots of laughs.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-pastel-blue/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-pastel-blue">celebration</span>
+</div>
+<h3 class="font-bold text-charcoal dark:text-light-text mt-2">Guess the Date</h3>
+<p class="text-sm text-gray-500 dark:text-light-text/60">Who will be the closest to baby's arrival?</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-pastel-pink/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-pastel-pink">cake</span>
+</div>
+<h3 class="font-bold text-charcoal dark:text-light-text mt-2">Diaper Raffle</h3>
+<p class="text-sm text-gray-500 dark:text-light-text/60">Bring a pack of diapers to enter our raffle!</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-gold/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-gold">toys</span>
+</div>
+<h3 class="font-bold text-charcoal dark:text-light-text mt-2">Baby Bingo</h3>
+<p class="text-sm text-gray-500 dark:text-light-text/60">Mark off your squares as gifts are opened.</p>
+</div>
+</div>
+</div>
+<div class="mt-12 bg-white dark:bg-background-dark/50 rounded-xl p-6 sm:p-8 shadow-md border border-gray-100 dark:border-gray-800">
+<h2 class="text-charcoal dark:text-light-text text-2xl font-bold leading-tight tracking-tight text-center font-display">Kindly RSVP by August 10th</h2>
+<form class="mt-8 flex flex-col gap-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-charcoal dark:text-light-text/80 mb-2" for="name">Full Name</label>
+<input class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 focus:ring-pastel-blue focus:border-pastel-blue dark:bg-background-dark dark:text-light-text" id="name" name="name" placeholder="Your Name" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-charcoal dark:text-light-text/80 mb-2" for="guests">Number of Guests</label>
+<input class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 focus:ring-pastel-blue focus:border-pastel-blue dark:bg-background-dark dark:text-light-text" id="guests" min="1" name="guests" type="number" value="1"/>
+</div>
+</div>
+<div>
+<span class="block text-sm font-medium text-charcoal dark:text-light-text/80 mb-3">Will you be attending?</span>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<input class="h-4 w-4 text-pastel-blue focus:ring-pastel-blue border-gray-300 dark:border-gray-600 dark:bg-background-dark" id="yes" name="attendance" type="radio" value="yes"/>
+<label class="text-charcoal dark:text-light-text" for="yes">Yes, with joy!</label>
+</div>
+<div class="flex items-center gap-2">
+<input class="h-4 w-4 text-pastel-pink focus:ring-pastel-pink border-gray-300 dark:border-gray-600 dark:bg-background-dark" id="no" name="attendance" type="radio" value="no"/>
+<label class="text-charcoal dark:text-light-text" for="no">No, but with you in spirit</label>
+</div>
+</div>
+</div>
+<button class="flex w-full sm:w-auto sm:self-center min-w-[180px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-5 bg-gold text-charcoal text-base font-bold leading-normal tracking-[0.015em] hover:bg-yellow-400 transition-colors" type="submit">
+<span class="truncate">Submit RSVP</span>
+</button>
+</form>
+</div>
+<div class="mt-12 bg-white dark:bg-background-dark/50 rounded-xl p-6 sm:p-8 shadow-md border border-gray-100 dark:border-gray-800 text-center">
+<h2 class="text-charcoal dark:text-light-text text-2xl font-bold leading-tight tracking-tight font-display">Gift Registry</h2>
+<p class="text-charcoal dark:text-light-text/80 text-base font-normal leading-relaxed mt-4 mb-6 max-w-md mx-auto">Your love and support are all we ask for. However, if you wish to give a gift, we are registered at the link below.</p>
+<a class="inline-flex items-center justify-center gap-2 rounded-full h-12 px-6 bg-gradient-to-r from-pastel-blue to-pastel-pink text-white text-base font-bold leading-normal tracking-wide hover:opacity-90 transition-opacity" href="#">
+<span class="material-symbols-outlined">card_giftcard</span>
+<span>View Our Registry</span>
+</a>
+</div>
+<div class="mt-16 text-center py-8 border-t border-gray-200 dark:border-gray-700">
+<p class="text-gray-500 dark:text-light-text/60">With love, Jessica &amp; Mark</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src="script.js"></script>
+</body></html>
